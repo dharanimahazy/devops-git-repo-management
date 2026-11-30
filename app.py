@@ -1,3 +1,6 @@
+import logging
+
+logging.basicConfig(level=logging.INFO)
 def system_check():
     print("=== System Health Check ===")
     print("Status: All services operational")
